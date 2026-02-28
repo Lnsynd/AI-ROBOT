@@ -1,0 +1,13 @@
+package org.lqs.ai.robot;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class AiRobotSpringbootApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
